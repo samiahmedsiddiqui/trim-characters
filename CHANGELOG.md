@@ -1,5 +1,23 @@
 # trim-characters changelog
 
+## 2.1.0 - Dec 29, 2026
+
+### Fix
+
+- Words no longer run together when block tags or line breaks sit between them, for example `<p>one</p><p>two</p>`.
+- With `breakWord` set to `false`, a first word longer than `charLength` is cut instead of returning only the ending.
+- No space is left before the ending, and a cut never lands inside an HTML entity such as `&amp;` or splits an emoji.
+- Non-breaking and other Unicode spaces are treated as spaces.
+- `charLength` that is zero, negative or not a number falls back to the default of 155; a number given as text is used.
+- Missing text returns an empty string, and numbers are converted to text, instead of throwing an error.
+- TypeScript: `charLength`, `breakWord` and `more` are optional, as documented.
+
+### Maintenance
+
+- Updated the development tools (ESLint 10, TypeScript 5.9, tsd 0.33), moved the tests to Node.js's built-in test runner and removed the old Travis CI and AppVeyor setup.
+- Package details now point to TrunkCode.
+- Requires Node.js 18 or newer.
+
 ## 2.0.0 - Apr 30, 2021
 
 ### Enhancement
