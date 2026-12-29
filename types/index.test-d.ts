@@ -17,3 +17,7 @@ console.log('Trim Characters with breaking words:');
 console.log('-------------------------------');
 console.log(trimmedChar2);
 console.log('\n');
+
+trimCharacters(text);
+trimCharacters(text, 70);
+trimCharacters(text, 70, false);
