@@ -1,0 +1,24 @@
+{
+	"name": "trim-characters",
+	"platform": "npm",
+	"description": "Trims text to a certain number of characters. You can define either to break-word to maintain the number of characters limit or characters limit may decrease to avoid breaking words.",
+	"tagline": "Trim text or HTML to a set number of characters",
+	"author": {
+		"name": "TrunkCode",
+		"url": "https://www.trunkcode.com/"
+	},
+	"homepage": "https://www.trunkcode.com/products/trim-characters/",
+	"topics": [
+		"npm-package",
+		"trim",
+		"characters",
+		"trim-characters",
+		"truncate",
+		"excerpt",
+		"strip-tags",
+		"break-word",
+		"without-break-word",
+		"react"
+	],
+	"license": "MIT"
+}
